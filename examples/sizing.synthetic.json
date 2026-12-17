@@ -1,0 +1,9 @@
+{
+  "capital": "100000",
+  "entry_price": "100",
+  "stop_price": "90",
+  "lot_size": 10,
+  "allocation_fraction": "0.10",
+  "risk_fraction": "0.01",
+  "estimated_round_trip_cost": "100"
+}

@@ -1,0 +1,15 @@
+{
+  "entry_price": "100",
+  "entry_at": "2026-01-01T09:00:00+05:30",
+  "quantity": 10,
+  "observations": [
+    {"at": "2026-01-01T09:15:00+05:30", "price": "105"},
+    {"at": "2026-01-01T10:00:00+05:30", "price": "122"},
+    {"at": "2026-01-01T11:00:00+05:30", "price": "108"},
+    {"at": "2026-01-01T15:30:00+05:30", "price": "95"}
+  ],
+  "target_fraction": "0.20",
+  "stop_fraction": "0.10",
+  "trailing_fraction": "0.10",
+  "estimated_round_trip_cost": "10"
+}
